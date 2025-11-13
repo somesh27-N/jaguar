@@ -1,0 +1,35 @@
+@font-face {
+    font-family: apple;
+    src: url(./sf-pro-text_regular.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(141, 137, 137);
+}
+#card{
+    height: 600px;
+    width: 450px;
+    background-color: rgb(22, 22, 22);
+    border-radius: 20px;
+    border: solid;
+    padding: 20px;
+}
+#card img{
+    height: 50%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border: solid ,rgb(218, 211, 211);
+    border-radius: 20px;
+}

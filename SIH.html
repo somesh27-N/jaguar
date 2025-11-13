@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenith - Your Personalized Career Advisor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* A deep, near-black color */
+            color: #c9d1d9; /* Soft white for text */
+        }
+        /* Custom scrollbar for a more modern look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #161b22;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #30363d;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #58a6ff;
+        }
+        /* A subtle glow effect for buttons and active items */
+        .glow-effect {
+            box-shadow: 0 0 5px rgba(59, 130, 246, 0.3), 0 0 10px rgba(59, 130, 246, 0.2);
+        }
+        .glow-effect-hover:hover {
+            box-shadow: 0 0 8px rgba(59, 130, 246, 0.5), 0 0 15px rgba(59, 130, 246, 0.3);
+        }
+        /* Glassmorphism effect for cards */
+        .card-glass {
+            background: rgba(22, 27, 34, 0.6);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(48, 54, 61, 0.5);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+    <div class="flex h-screen bg-[#0d1117]">
+        <!-- Sidebar Navigation -->
+        <aside class="w-64 flex-shrink-0 bg-[#161b22] border-r border-[#30363d] p-6 hidden md:flex flex-col justify-between">
+            <div>
+                <!-- Logo -->
+                <div class="flex justify-center mb-10">
+                    <img src="./Gemini_Generated_Image_ffqbroffqbroffqb.png" alt="Zenith Logo" class="w-32">
+                </div>
+                
+                <!-- Navigation Links -->
+                <nav class="space-y-3">
+                    <a href="#" class="flex items-center space-x-3 px-4 py-2 rounded-lg text-white bg-blue-600 glow-effect transition-all duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                        <span>Dashboard</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-2 rounded-lg text-gray-400 hover:bg-[#30363d] hover:text-white transition-all duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        <span>Self Growth</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-2 rounded-lg text-gray-400 hover:bg-[#30363d] hover:text-white transition-all duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3h2m-4 3h2m-4 3h2m-4 3h2"></path></svg>
+                        <span>News</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-2 rounded-lg text-gray-400 hover:bg-[#30363d] hover:text-white transition-all duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                        <span>Reports</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-2 rounded-lg text-gray-400 hover:bg-[#30363d] hover:text-white transition-all duration-300">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"></path></svg>
+                        <span>Clear Path</span>
+                    </a>
+                </nav>
+            </div>
+            <!-- Sidebar footer -->
+            <div class="space-y-3">
+                 <a href="#" class="flex items-center space-x-3 px-4 py-2 rounded-lg text-gray-400 hover:bg-[#30363d] hover:text-white transition-all duration-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <span>About Us</span>
+                </a>
+                 <a href="#" class="flex items-center space-x-3 px-4 py-2 rounded-lg text-gray-400 hover:bg-[#30363d] hover:text-white transition-all duration-300">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                    <span>Settings</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 flex flex-col overflow-y-auto">
+            <!-- Top Bar -->
+            <header class="flex-shrink-0 bg-[#161b22] border-b border-[#30363d] p-4 flex items-center justify-between">
+                <!-- Search Bar -->
+                <div class="relative w-full max-w-xs">
+                    <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                        <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                    </div>
+                    <input type="text" placeholder="Search..." class="w-full pl-10 pr-4 py-2 bg-[#0d1117] border border-[#30363d] rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300">
+                </div>
+                
+                <!-- Right Side Actions -->
+                <div class="flex items-center space-x-4">
+                    <button id="ai-assistant-btn" class="relative overflow-hidden flex items-center space-x-2 bg-gradient-to-r from-blue-500 to-purple-600 text-white px-4 py-2 rounded-lg glow-effect-hover transition-all duration-300 group">
+                        <span class="absolute w-0 h-0 transition-all duration-300 ease-out bg-white rounded-full group-hover:w-32 group-hover:h-32 opacity-10"></span>
+                         <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+                        <span>AI Assistant</span>
+                    </button>
+                    <!-- Profile Dropdown -->
+                    <div class="relative">
+                        <button id="profile-button" class="flex items-center space-x-2">
+                            <img src="https://placehold.co/40x40/58a6ff/0d1117?text=U" alt="User Profile" class="w-10 h-10 rounded-full border-2 border-[#30363d]">
+                            <div class="text-left hidden lg:block">
+                                <p class="font-semibold text-white">Valued User</p>
+                                <p class="text-xs text-gray-400">Student</p>
+                            </div>
+                        </button>
+                        <!-- Dropdown content (hidden by default) -->
+                    </div>
+                </div>
+            </header>
+
+            <!-- Main Content Area -->
+            <div class="p-6 md:p-8 flex-1 animate-fade-in">
+                <h2 class="text-3xl font-bold text-white mb-2">Welcome Back!</h2>
+                <p class="text-gray-400 mb-8">Your personalized dashboard is ready. Let's shape your future.</p>
+
+                <!-- Action Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    
+                    <!-- Card 1: View Best College -->
+                    <div class="card-glass rounded-xl p-6 flex flex-col items-start hover:-translate-y-2 transition-transform duration-300">
+                        <div class="bg-blue-500/20 p-3 rounded-lg mb-4">
+                            <svg class="w-8 h-8 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 14l9-5-9-5-9 5 9 5z"></path><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-9.998 12.078 12.078 0 01.665-6.479L12 14z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-9.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222 4 2.222V20M1 12v7a2 2 0 002 2h18a2 2 0 002-2v-7"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2">View Best Colleges</h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-1">Explore top-ranked universities and colleges tailored to your profile and interests.</p>
+                        <button class="w-full bg-gray-700/50 hover:bg-gray-600/50 text-white py-2 rounded-lg transition-colors duration-300">Explore Now</button>
+                    </div>
+
+                    <!-- Card 2: Discover Your Passion -->
+                     <div class="card-glass rounded-xl p-6 flex flex-col items-start hover:-translate-y-2 transition-transform duration-300">
+                        <div class="bg-orange-500/20 p-3 rounded-lg mb-4">
+                           <svg class="w-8 h-8 text-orange-400" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.09 13.59c-.52 1.1-1.57 2.4-2.09 3.41-.52-1-1.57-2.31-2.09-3.41-.52-1.1-1.04-2.2-.52-3.41.52-1.2 1.57-2.09 2.61-2.09s2.09.89 2.61 2.09c.52 1.21 0 2.31-.52 3.41Z"/><path d="M12 22s-3-2-6-6c-3-4-3-8 0-11s8-2 8 2l-1.5 1.5"/></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Discover Your Passion</h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-1">Engage with interactive tools to find a career path that truly excites you.</p>
+                        <button class="w-full bg-gray-700/50 hover:bg-gray-600/50 text-white py-2 rounded-lg transition-colors duration-300">Find Your Calling</button>
+                    </div>
+
+                    <!-- Card 3: Apply for Counseling -->
+                     <div class="card-glass rounded-xl p-6 flex flex-col items-start hover:-translate-y-2 transition-transform duration-300">
+                        <div class="bg-green-500/20 p-3 rounded-lg mb-4">
+                           <svg class="w-8 h-8 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Apply for Counseling</h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-1">Schedule a one-on-one session with our experienced career counselors.</p>
+                        <button class="w-full bg-gray-700/50 hover:bg-gray-600/50 text-white py-2 rounded-lg transition-colors duration-300">Book a Session</button>
+                    </div>
+
+                    <!-- Card 3: Private Talk -->
+                    <div class="card-glass rounded-xl p-6 flex flex-col items-start hover:-translate-y-2 transition-transform duration-300">
+                        <div class="bg-purple-500/20 p-3 rounded-lg mb-4">
+                           <svg class="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Talk with AI & Expert</h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-1">Get instant advice from our AI or connect with a human expert for deeper insights.</p>
+                        <button class="w-full bg-gray-700/50 hover:bg-gray-600/50 text-white py-2 rounded-lg transition-colors duration-300">Start Chat</button>
+                    </div>
+
+                    <!-- Card 4: Career Opportunity -->
+                     <div class="card-glass rounded-xl p-6 flex flex-col items-start hover:-translate-y-2 transition-transform duration-300">
+                        <div class="bg-yellow-500/20 p-3 rounded-lg mb-4">
+                           <svg class="w-8 h-8 text-yellow-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Career Opportunities</h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-1">Discover internships and job openings from top companies that match your skill set.</p>
+                        <button class="w-full bg-gray-700/50 hover:bg-gray-600/50 text-white py-2 rounded-lg transition-colors duration-300">Find Openings</button>
+                    </div>
+
+                    <!-- Card 5: Apply for Internship -->
+                     <div class="card-glass rounded-xl p-6 flex flex-col items-start hover:-translate-y-2 transition-transform duration-300">
+                        <div class="bg-cyan-500/20 p-3 rounded-lg mb-4">
+                           <svg class="w-8 h-8 text-cyan-400" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Apply for Internship</h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-1">Find and apply for exclusive internship opportunities to kickstart your professional journey.</p>
+                        <button class="w-full bg-gray-700/50 hover:bg-gray-600/50 text-white py-2 rounded-lg transition-colors duration-300">Browse Internships</button>
+                    </div>
+
+                    <!-- Card 6: Skill Assessment -->
+                     <div class="card-glass rounded-xl p-6 flex flex-col items-start hover:-translate-y-2 transition-transform duration-300">
+                        <div class="bg-red-500/20 p-3 rounded-lg mb-4">
+                           <svg class="w-8 h-8 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Skill Assessment</h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-1">Take our adaptive tests to identify your strengths and areas for improvement.</p>
+                        <button class="w-full bg-gray-700/50 hover:bg-gray-600/50 text-white py-2 rounded-lg transition-colors duration-300">Start Test</button>
+                    </div>
+
+                     <!-- Card 6: Profile Login Page (as a link) -->
+                     <div class="card-glass rounded-xl p-6 flex flex-col items-start hover:-translate-y-2 transition-transform duration-300">
+                        <div class="bg-indigo-500/20 p-3 rounded-lg mb-4">
+                           <svg class="w-8 h-8 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2">Manage Your Profile</h3>
+                        <p class="text-gray-400 text-sm mb-4 flex-1">Keep your personal information, academic records, and preferences up to date.</p>
+                        <button class="w-full bg-gray-700/50 hover:bg-gray-600/50 text-white py-2 rounded-lg transition-colors duration-300">Go to Profile</button>
+                    </div>
+
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- AI Assistant Chatbot Modal -->
+    <div id="chatbot-modal" class="fixed inset-0 bg-black/60 backdrop-blur-sm flex justify-center items-center z-50 hidden">
+        <div class="card-glass w-full max-w-lg h-[80vh] max-h-[700px] rounded-2xl flex flex-col shadow-2xl shadow-blue-500/10">
+            <!-- Header -->
+            <div class="flex items-center justify-between p-4 border-b border-[#30363d]">
+                <div class="flex items-center space-x-3">
+                    <div class="relative">
+                        <svg class="w-8 h-8 text-blue-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+                        <span class="absolute bottom-0 right-0 block h-2.5 w-2.5 rounded-full bg-green-500 ring-2 ring-[#161b22]"></span>
+                    </div>
+                    <h3 class="font-semibold text-white">Zenith AI Career Advisor</h3>
+                </div>
+                <button id="close-chatbot-btn" class="text-gray-400 hover:text-white transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <!-- Chat Messages -->
+            <div id="chat-messages" class="flex-1 p-4 space-y-4 overflow-y-auto">
+                <!-- Initial Bot Message -->
+                <div class="flex items-start space-x-3">
+                    <div class="flex-shrink-0 w-8 h-8 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center font-bold text-sm text-white">Z</div>
+                    <div class="bg-[#30363d] rounded-lg p-3 max-w-xs md:max-w-md">
+                        <p class="text-sm">Hello! I'm the Zenith AI Career Advisor. How can I help you explore your future today? You can ask me about colleges, career paths, or interview tips.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Input Form -->
+            <div class="p-4 border-t border-[#30363d]">
+                <form id="chat-form" class="flex items-center space-x-2">
+                    <input type="text" id="chat-input" placeholder="Ask about your career..." class="flex-1 pl-4 pr-4 py-2 bg-[#0d1117] border border-[#30363d] rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all duration-300" autocomplete="off">
+                    <button type="submit" class="bg-blue-600 text-white p-2 rounded-lg glow-effect-hover">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const aiAssistantBtn = document.getElementById('ai-assistant-btn');
+            const chatbotModal = document.getElementById('chatbot-modal');
+            const closeChatbotBtn = document.getElementById('close-chatbot-btn');
+            const chatForm = document.getElementById('chat-form');
+            const chatInput = document.getElementById('chat-input');
+            const chatMessages = document.getElementById('chat-messages');
+
+            // --- Toggle Chatbot Modal ---
+            aiAssistantBtn.addEventListener('click', () => {
+                chatbotModal.classList.remove('hidden');
+            });
+
+            closeChatbotBtn.addEventListener('click', () => {
+                chatbotModal.classList.add('hidden');
+            });
+
+            // Close with a click outside the modal
+            chatbotModal.addEventListener('click', (e) => {
+                if (e.target === chatbotModal) {
+                    chatbotModal.classList.add('hidden');
+                }
+            });
+
+            // --- Handle Chat Logic ---
+            const botResponses = {
+                "college": "Top colleges for Computer Science include MIT, Stanford, and Carnegie Mellon. It's important to consider factors like location, culture, and specific research areas.",
+                "career": "A career in software development is promising, with high demand and salaries. Other growing fields include data science, AI/ML, and cybersecurity. What are your interests?",
+                "interview": "For interviews, prepare by researching the company, practicing common questions using the STAR method (Situation, Task, Action, Result), and having thoughtful questions to ask them.",
+                "default": "That's an excellent question. To give you the best advice, could you tell me a bit more about your academic background and what you're passionate about?"
+            };
+
+            const addMessage = (message, sender) => {
+                const messageDiv = document.createElement('div');
+                if (sender === 'user') {
+                    messageDiv.className = 'flex justify-end';
+                    messageDiv.innerHTML = `
+                        <div class="bg-blue-600 rounded-lg p-3 max-w-xs md:max-w-md">
+                            <p class="text-sm text-white">${message}</p>
+                        </div>`;
+                } else {
+                    messageDiv.className = 'flex items-start space-x-3';
+                    messageDiv.innerHTML = `
+                        <div class="flex-shrink-0 w-8 h-8 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center font-bold text-sm text-white">Z</div>
+                        <div class="bg-[#30363d] rounded-lg p-3 max-w-xs md:max-w-md">
+                            <p class="text-sm">${message}</p>
+                        </div>`;
+                }
+                chatMessages.appendChild(messageDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight; // Auto-scroll
+            };
+            
+            const getBotResponse = (userInput) => {
+                const lowerInput = userInput.toLowerCase();
+                if (lowerInput.includes('college') || lowerInput.includes('university')) {
+                    return botResponses.college;
+                } else if (lowerInput.includes('career') || lowerInput.includes('job')) {
+                    return botResponses.career;
+                } else if (lowerInput.includes('interview') || lowerInput.includes('prepare')) {
+                    return botResponses.interview;
+                } else {
+                    return botResponses.default;
+                }
+            };
+
+            chatForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const userMessage = chatInput.value.trim();
+                if (!userMessage) return;
+                
+                addMessage(userMessage, 'user');
+                chatInput.value = '';
+
+                // Simulate bot thinking and respond
+                setTimeout(() => {
+                    const botMessage = getBotResponse(userMessage);
+                    addMessage(botMessage, 'bot');
+                }, 1000 + Math.random() * 500);
+            });
+        });
+    </script>
+</body>
+</html>
+
+
+
+

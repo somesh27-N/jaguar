@@ -1,0 +1,148 @@
+@font-face {
+    font-family: demon;
+    src: url(./bloodcrow.ttf);
+}
+@font-face {
+    font-family: apple;
+    src: url(./sf-pro-text_regular.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#parent {
+    height: 100%;
+    width: 100%;
+    background: radial-gradient(rgb(74, 73, 73), black);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#parent #img{
+    height: 80px;
+    width: 80px;
+    position: absolute;
+    top: 0px;
+    left: 700px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+#parent h1{
+    color: white;
+    font-family:demon ;
+    font-size: 120px;
+    position: absolute;
+    top: 30px;
+    left: 330px;
+}
+#parent h2{
+    color: white;
+    font-family:apple ;
+    position: absolute;
+     top: 150px;
+    left: 500px;
+    text-transform: capitalize;
+    text-shadow: black;
+    font-weight: 200;
+    letter-spacing: 20px;
+}
+#child1 {
+    position: absolute;
+    top: 200px;
+    left: 150px;
+    background-color: white;
+    height: 400px;
+    width: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+    transition: 0.7s;
+}
+#child2 {
+    position: absolute;
+    top: 200px;
+    left: 630px;
+    background-color: white;
+    height: 400px;
+    width: 300px;
+    overflow: hidden;
+    border-radius: 10px;
+    transition: 0.7s;
+}
+#child3 {
+    position: absolute;
+    top: 200px;
+    left: 1100px;
+    background-color: white;
+    height: 400px;
+    width: 300px;
+    overflow: hidden;
+    border-radius: 10px;    transition: 0.7s;
+}
+#child1 img{
+        height: 100%;
+        width: 100%;
+        transition: 0.7s;
+}
+#child2 img{
+        height: 100%;
+        width: 100%;
+        transition: 0.7s;
+}
+#child3 img{
+        height: 100%;
+        width: 100%;
+        transition: 0.7s;
+}
+#child1:hover{
+    scale: 1.1;
+}
+#child1 img:hover{
+    scale: 1.1;
+}
+#child2:hover{
+    scale: 1.1;
+}
+#child2 img:hover{
+    scale: 1.1;
+}
+#child3:hover{
+    scale: 1.1;
+}
+#child3 img:hover{
+    scale: 1.1;
+}
+button{
+    position: absolute;
+    top: 625px;
+    left: 700px;
+    padding: 12px;
+    font-size: 17px;
+    font-family: apple;
+    border: 2px solid white;
+    color: white;
+    background-color: transparent;
+    border-radius: 50px;
+    padding-left: 2%;
+    padding-right: 2%;
+    padding-bottom: 1%;
+    padding-top: 1%;
+    transition: 0.2s;
+    
+}
+button:hover{
+    color: black;
+    background-color: white;
+}
+button:hover{
+     color: black;
+    background-color: white;
+}

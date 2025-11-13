@@ -1,0 +1,113 @@
+@font-face {
+    font-family: apple;
+    src: url(./sf-pro-text_regular.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+}
+nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 1%;
+    color: rgb(0, 0, 0);
+    font-family: apple;
+}
+#left h1{
+    font-size:20px;
+    font-weight: 500;
+    word-spacing: 20px;
+}
+#right{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:30px ;
+}
+#right h2{
+    font-size:20px;
+    font-weight: 500;
+    word-spacing: 20px;
+}
+#photo{
+    height: 120px;
+    width: 120px;
+    position: absolute;
+    left: 50%;
+    top: 20%;
+    background-color: beige;
+    transform: translate(-50% , -50%);
+    border-radius: 50%;
+    overflow: hidden;
+}
+#photo img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+#centre{
+    height: 60%;
+    width: 50%;
+    position: absolute;
+    top: 24%;
+    left: 30%;
+    position: relative;
+}
+h3{
+    position: absolute;
+    left: 25%;
+    font-weight: 500;
+    font-size:30px;
+}
+#centre h1{
+    position: absolute;
+    top: 40px;
+    font-weight: 900;
+    font-size:60px;
+    padding: 20px;
+    text-align: center;
+    font-family: apple;
+}
+#centre p{
+    position: absolute;
+    top: 75%;
+    left: 27px;
+    font-weight: 800;
+    font-size:20px;
+    text-align: center;
+    font-family: apple;
+}
+button{
+    position: absolute;
+    left: 44%;
+    top: 90%;
+    height: 50px;
+    width: 170px;
+    border-radius: 50px;
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    padding: 2px;
+    text-align: center;
+    font-family: apple;
+    border-color: black;
+}
+button:hover{
+    border-color: black;
+    background-color: transparent;
+    color: black;
+}

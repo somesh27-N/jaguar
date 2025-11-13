@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+h1{
+    color: aqua;
+    background-color: black;
+    font-size: 150px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-style: italic;
+    font-weight: 400;
+    text-align: center;
+    text-transform: capitalize;
+
+    
+}
+
+#box1{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+}

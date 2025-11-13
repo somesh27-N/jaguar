@@ -1,0 +1,77 @@
+@font-face{
+    font-family: style;
+    src: url(./Birds\ of\ Paradise\ ╕\ PERSONAL\ USE\ ONLY.ttf);
+}
+@font-face{
+    font-family:horror;
+    src: url(./HelpMe.ttf);
+}
+@font-face{
+    font-family: bold;
+    src: url(./bloodcrow.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-image: url(https://wallpapercave.com/wp/wp6555690.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#a{
+    color: white;
+    position: absolute;
+    top: 3%;
+    left: 37%;
+    font-family: style;
+    font-size: 90px;
+    font-style: italic;
+    font-weight: 100;
+    transition: all ease 1s;
+    text-transform: capitalize;
+}
+#a:hover{
+    color: rgb(236, 253, 1);
+}
+
+#b{
+    color: white;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    font-family:horror;
+    font-size: 70px;
+    font-style: italic;
+    font-weight: 100;
+    transition: all ease 1s;
+}
+#b:hover{
+    color: red;
+}
+button{
+    margin-top: 15%;
+    margin-left: 35%;
+    padding-left: 2%;
+    padding-right: 2%;
+    padding-bottom: 1%;
+    padding-top: 1%;
+    font-family: bold;
+    font-size: 200%;
+    border: 2px solid black;
+    border-radius:20px;
+    background-color: transparent;
+    color: white;
+    transition: all ease 1s;
+}
+button:hover{
+    color: black;
+    background-color: white;
+}

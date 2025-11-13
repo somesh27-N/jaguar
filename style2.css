@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+h1{
+    color: crimson;
+    background-color: black;
+    font-size: 100px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+    font-weight: 300;
+    text-align: center;
+    text-transform: capitalize;
+}
+#box1{
+    height: 200px;
+    width: 200px;   
+    background-color: black;
+}
+
+#box2{
+    height: 200px;
+    width: 200px; 
+    background: linear-gradient(yellow , black);
+}
+
+#box3{
+    height: 200px;
+    width: 200px; 
+    background:radial-gradient(black 30%, red );
+}
+
+#box4{
+    height: 200px;
+    width: 200px; 
+    background: conic-gradient(violet , indigo , blue , green , yellow , orange  , red , violet);
+}
+
+#box5{
+    height: 100%;
+    width: 100%;
+    background-image: url(https://wallpapercave.com/dwp2x/wp6164410.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}

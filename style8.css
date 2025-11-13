@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#parent{
+    display: flex;
+    padding: 10px;
+    background-color: aqua;
+    overflow: hidden;
+
+}
+h1{
+    padding: 10px;
+    font-size: 50px;
+    text-transform: uppercase;
+    background-color: black;
+    color: white;
+    gap: 50px;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+    animation-name: move;
+    animation-iteration-count: infinite;
+
+}
+@keyframes move {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
