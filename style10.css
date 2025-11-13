@@ -1,0 +1,47 @@
+@font-face {
+    font-family: apple;
+    src: url(./sf-pro-text_regular.woff2);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#box{
+    height: 250px;
+    width: 250px;
+    background-color: rgb(130, 129, 129);
+    position: absolute;
+    right: 45%;
+    top: 20%;
+    border-radius: 20px;
+}
+
+button{
+    position: absolute;
+    right: 50%;
+    top: 60%;
+    background-color: rgb(0, 0, 0);
+    border-radius: 20px;
+    color: white;
+    height: 30px;
+    width: 100px;
+    font-family:apple ;
+    
+}
+
+button:active{
+    scale: 0.9;
+}
+h1{
+    position:absolute;
+    right: 40%;
+    top: 25%;
+    color: white;
+    font-family: apple;
+    font-size: 100px;
+}
